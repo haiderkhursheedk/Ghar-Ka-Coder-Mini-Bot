@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import './index.css';
-import { coin, trophy, binanceLogo, hamsterCoin, mainCharacter } from './images';
+import { mainCharacter } from './images';
 import Mine from './icons/Mine';
 import Friends from './icons/Friends';
 import Coins from './icons/Coins';
@@ -47,21 +47,21 @@ const App = () => {
         {/* Bottom Navigation */}
         <div className="fixed bottom-0 left-0 w-full px-4 pb-4 z-50">
           <div className="flex justify-around bg-[#272a2f] py-2 rounded-xl items-center w-full max-w-xl mx-auto">
-            <div className={`text-center ${activeTab === 'home' ? 'text-white' : 'text-[#85827d]'}`} onClick={() => setActiveTab('home')}>
-              <img src={mainCharacter} alt="Home" className="w-8 h-8 mx-auto" />
-              <p className="text-sm">Home</p>
+            <div className={`cursor-pointer text-center ${activeTab === 'home' ? 'text-white' : 'text-[#85827d]'}`} onClick={() => setActiveTab('home')}>
+              <img src={mainCharacter} alt="Home" className="w-6 h-6 mx-auto" />
+              <p className="text-sm mt-1">Home</p>
             </div>
-            <div className={`text-center ${activeTab === 'task' ? 'text-white' : 'text-[#85827d]'}`} onClick={() => setActiveTab('task')}>
-              <Mine className="w-8 h-8 mx-auto" />
-              <p className="text-sm">Task</p>
+            <div className={`cursor-pointer text-center ${activeTab === 'task' ? 'text-white' : 'text-[#85827d]'}`} onClick={() => setActiveTab('task')}>
+              <Mine className="w-6 h-6 mx-auto" />
+              <p className="text-sm mt-1">Task</p>
             </div>
-            <div className={`text-center ${activeTab === 'referral' ? 'text-white' : 'text-[#85827d]'}`} onClick={() => setActiveTab('referral')}>
-              <Friends className="w-8 h-8 mx-auto" />
-              <p className="text-sm">Referral</p>
+            <div className={`cursor-pointer text-center ${activeTab === 'referral' ? 'text-white' : 'text-[#85827d]'}`} onClick={() => setActiveTab('referral')}>
+              <Friends className="w-6 h-6 mx-auto" />
+              <p className="text-sm mt-1">Referral</p>
             </div>
-            <div className={`text-center ${activeTab === 'profile' ? 'text-white' : 'text-[#85827d]'}`} onClick={() => setActiveTab('profile')}>
-              <Coins className="w-8 h-8 mx-auto" />
-              <p className="text-sm">Profile</p>
+            <div className={`cursor-pointer text-center ${activeTab === 'profile' ? 'text-white' : 'text-[#85827d]'}`} onClick={() => setActiveTab('profile')}>
+              <Coins className="w-6 h-6 mx-auto" />
+              <p className="text-sm mt-1">Profile</p>
             </div>
           </div>
         </div>
