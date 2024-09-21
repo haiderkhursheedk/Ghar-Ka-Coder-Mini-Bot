@@ -1,11 +1,13 @@
+import HyperText from "../components/hyper-text";
+
 const Profile = () => {
-    return (
-      <div>
-        <h1>Coming Soon 😊</h1>
-        {/* Add the actual content for the Home tab */}
-      </div>
-    );
-  };
-  
-  export default Profile;
-  
+  return (
+    <div className="fixed inset-0 flex flex-col items-center justify-center text-white" 
+         style={{ background: '#000000'}}>
+          <HyperText className="text-4xl font-bold text-black dark:text-white arcade-font ml-2 text-center"text="$CODR"/>
+      <span className="text-3xl font-bold lato-semibold mt-2">Airdrop is coming soon</span>
+    </div>
+  );
+};
+
+export default Profile;

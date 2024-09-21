@@ -6,6 +6,52 @@ body {
   font-family: sans-serif;
 }
 
+@font-face {
+  font-family: 'Arcade Gamer';
+  src: url('./fonts/arcade_gamer.TTF') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Lato Semibold';
+  src: url('./fonts/lato_semibold.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.arcade-font {
+  font-family: "Arcade Gamer";
+}
+
+.lato-semibold {
+  font-family: "Lato Semibold";
+}
+
+.task-section-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  color: white;
+}
+
+.task-category {
+  background-color: #1f1f1f;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.task-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.task-item button {
+  width: max-content;
+}
+
+
 @keyframes float {
   0% {
     opacity: 1;
@@ -19,6 +65,13 @@ body {
 
 .bg-gradient-main {
   background: #000000;
+}
+
+.bg-main {
+  background-image: url('./images/background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .bg-gradient-overlay {

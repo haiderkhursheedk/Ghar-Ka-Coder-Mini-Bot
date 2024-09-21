@@ -1,11 +1,11 @@
 import coin from "./codrcoin.png";
-import trophy from "./trophy.png";
-import binanceLogo from "./binance-logo.png";
-import mainCharacter from "./main-character.png";
+import coinr from "./codrcoin4.png";
+import mainCharacter from "./main.png";
+import tokenSymbol from "./token-symbol.png";
 
 export {
     coin,
-    trophy,
-    binanceLogo,
-    mainCharacter
+    coinr,
+    mainCharacter,
+    tokenSymbol
 }
