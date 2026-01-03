@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import ReactDOM from 'react-dom/client';
-import App from './App';
 import './index.css';
 import Splash from './Splash';
+import TelegramLogin from './TelegramLogin';
+import App from './App';
 
 const RootComponent = () => {
   const [isSplashVisible, setSplashVisible] = useState(true);
@@ -10,9 +11,9 @@ const RootComponent = () => {
   useEffect(() => {
     const timer = setTimeout(() => {
       setSplashVisible(false);
-    }, 3000); // Splash screen visible for 3 seconds
+    }, 3000);
 
-    return () => clearTimeout(timer); // Cleanup timer on component unmount
+    return () => clearTimeout(timer);
   }, []);
 
   return isSplashVisible ? <Splash /> : <App />;

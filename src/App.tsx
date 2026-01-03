@@ -34,21 +34,16 @@ const App = () => {
       </div>
 
       <div className="w-full z-10 min-h-screen flex flex-col items-center text-white">
-        {/* Header */}
-       
-        {/* Main Content */}
         <div className="flex-grow flex items-center justify-center mt-20 mb-20">
           <div className="relative mt-4">
-            {/* Render content based on the active tab */}
             {renderContent()}
           </div>
         </div>
 
-        {/* Bottom Navigation */}
         <div className="fixed bottom-0 left-0 w-full px-4 pb-4 z-50">
-          <div className="flex justify-around bg-[#272a2f] py-2 rounded-xl items-center w-full max-w-xl mx-auto">
+          <div className="lato-bold flex justify-around bg-[#272a2f] py-2 rounded-xl border border-gray-500 items-center w-full max-w-xl mx-auto">
             <div className={`cursor-pointer text-center ${activeTab === 'home' ? 'text-white' : 'text-[#85827d]'}`} onClick={() => setActiveTab('home')}>
-              <img src={mainCharacter} alt="Home" className="w-8 h-8 mx-auto" />
+              <img src={mainCharacter} alt="Home" className="w-6 h-6 mx-auto" />
               <p className="text-sm mt-1">Home</p>
             </div>
             <div className={`cursor-pointer text-center ${activeTab === 'task' ? 'text-white' : 'text-[#85827d]'}`} onClick={() => setActiveTab('task')}>

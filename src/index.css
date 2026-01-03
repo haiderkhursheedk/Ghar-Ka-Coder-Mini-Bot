@@ -20,12 +20,23 @@ body {
   font-style: normal;
 }
 
+@font-face {
+  font-family: 'Lato Bold';
+  src: url('./fonts/lato_bold.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 .arcade-font {
   font-family: "Arcade Gamer";
 }
 
 .lato-semibold {
   font-family: "Lato Semibold";
+}
+
+.lato-bold {
+  font-family: "Lato bold";
 }
 
 .task-section-container {
@@ -50,6 +61,7 @@ body {
 .task-item button {
   width: max-content;
 }
+
 
 
 @keyframes float {
